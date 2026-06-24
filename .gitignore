@@ -1,0 +1,37 @@
+# Unreal Engine generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Visual Studio
+.vs/
+*.sln
+*.VC.db
+*.VC.opendb
+*.opensdf
+*.suo
+*.user
+*.userosscache
+*.sdf
+
+# Rider
+.idea/
+
+# Build outputs
+Build/Receipts/
+Build/Windows/
+Build/Linux/
+Build/Mac/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Plugin generated files
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+.claude/settings.local.json
